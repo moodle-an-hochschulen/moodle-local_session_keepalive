@@ -4,6 +4,10 @@ moodle-local_session_keepalive
 Changes
 -------
 
+### Unreleased
+
+* 2026-12-31 - Align README.md and SECURITY.md with our organization's revised documentation standards.
+
 ### v4.5-r4
 
 * 2026-11-16 - Docs: Update the description of the similar mechanism in Moodle core in the README, as the mentioned YUI module and AJAX script were removed from Moodle core in Moodle 3.8 already (see MDL-34498).
